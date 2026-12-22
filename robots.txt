@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://assmt.com.br/sitemap.xml
